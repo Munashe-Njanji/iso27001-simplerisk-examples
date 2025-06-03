@@ -1,0 +1,12 @@
+control_number,control_title,control_family,risk_subject,risk_source,likelihood,impact,mitigation_percent,test_name,test_frequency_days,audit_lead_in_days,file
+A.5.9,Inventory of information and other associated assets,Organisational,Lost or untracked devices and data go unnoticed,Process,High,Medium,40,Termly inventory spot check,90,14,controls/A.5.9-inventory-of-assets.md
+A.5.15,Access control,Organisational,Staff keep or gain access to data they should not see,People,High,High,50,Termly user access review,90,14,controls/A.5.15-access-control.md
+A.5.19,Information security in supplier relationships,Organisational,A supplier mishandles or loses school data,External,Medium,High,40,Annual supplier assurance check,365,30,controls/A.5.19-supplier-relationships.md
+A.5.24,Information security incident management planning and preparation,Organisational,Incidents are handled late or badly because nobody owns the response,Process,Medium,High,50,Annual incident tabletop exercise,365,30,controls/A.5.24-incident-management-planning.md
+A.5.34,Privacy and protection of PII,Organisational,Learner or staff personal data is exposed or misused,Process,Medium,Very High,40,Termly privacy compliance check,90,14,controls/A.5.34-privacy-and-protection-of-pii.md
+A.6.3,"Information security awareness, education and training",People,Staff fall for phishing or mishandle data through lack of awareness,People,High,High,30,Termly awareness check,90,14,controls/A.6.3-security-awareness-training.md
+A.7.7,Clear desk and clear screen,Physical,Confidential papers or unlocked screens are seen by learners or visitors,People,High,High,50,Monthly clear desk walk-through,30,5,controls/A.7.7-clear-desk-and-clear-screen.md
+A.8.5,Secure authentication,Technological,Staff accounts are taken over through stolen or guessed passwords,External,High,High,60,Termly MFA coverage check,90,14,controls/A.8.5-secure-authentication.md
+A.8.7,Protection against malware,Technological,Malware or ransomware spreads across school computers,External,High,High,60,Monthly anti-malware coverage check,30,5,controls/A.8.7-protection-against-malware.md
+A.8.8,Management of technical vulnerabilities,Technological,Attackers exploit unpatched school systems,System,High,High,50,Monthly patch compliance check,30,5,controls/A.8.8-technical-vulnerabilities.md
+A.8.13,Information backup,Technological,Critical school data cannot be restored after loss,System,Medium,Very High,60,Termly restore test: critical school data,90,14,controls/A.8.13-information-backup.md
