@@ -1,12 +1,32 @@
 control_number,control_title,control_family,risk_subject,risk_source,likelihood,impact,mitigation_percent,test_name,test_frequency_days,audit_lead_in_days,file
+A.5.1,Policies for information security,Organisational,Staff do not know the security rules they are expected to follow,Process,High,Medium,30,Annual policy review and acknowledgement check,365,30,controls/A.5.1-information-security-policies.md
+A.5.2,Information security roles and responsibilities,Organisational,Security tasks are missed because nobody owns them,People,Medium,Medium,30,Annual roles check,365,30,controls/A.5.2-roles-and-responsibilities.md
 A.5.9,Inventory of information and other associated assets,Organisational,Lost or untracked devices and data go unnoticed,Process,High,Medium,40,Termly inventory spot check,90,14,controls/A.5.9-inventory-of-assets.md
+A.5.10,Acceptable use of information and other associated assets,Organisational,School devices and networks are misused,People,High,Medium,30,Termly acceptable use sample check,90,14,controls/A.5.10-acceptable-use.md
+A.5.12,Classification of information,Organisational,Confidential information is handled like everyday information,Process,Medium,High,30,Termly classification sample check,90,14,controls/A.5.12-classification-of-information.md
+A.5.14,Information transfer,Organisational,Confidential information is sent to the wrong person or intercepted,People,Medium,High,40,Termly transfer route check,90,14,controls/A.5.14-information-transfer.md
 A.5.15,Access control,Organisational,Staff keep or gain access to data they should not see,People,High,High,50,Termly user access review,90,14,controls/A.5.15-access-control.md
 A.5.19,Information security in supplier relationships,Organisational,A supplier mishandles or loses school data,External,Medium,High,40,Annual supplier assurance check,365,30,controls/A.5.19-supplier-relationships.md
+A.5.23,Information security for use of cloud services,Organisational,Learner data ends up in unapproved or poorly set-up cloud apps,External,High,High,40,Termly cloud settings check,90,14,controls/A.5.23-cloud-services.md
 A.5.24,Information security incident management planning and preparation,Organisational,Incidents are handled late or badly because nobody owns the response,Process,Medium,High,50,Annual incident tabletop exercise,365,30,controls/A.5.24-incident-management-planning.md
+A.5.26,Response to information security incidents,Organisational,Incidents are not contained or reported on time,Process,Medium,High,40,Termly incident log review,90,14,controls/A.5.26-response-to-incidents.md
+A.5.30,ICT readiness for business continuity,Organisational,A power or internet outage stops critical school services,External,High,High,40,Annual continuity test,365,30,controls/A.5.30-ict-readiness-for-continuity.md
 A.5.34,Privacy and protection of PII,Organisational,Learner or staff personal data is exposed or misused,Process,Medium,Very High,40,Termly privacy compliance check,90,14,controls/A.5.34-privacy-and-protection-of-pii.md
+A.6.1,Screening,People,"Unsuitable people are given access to learners, exams or finance",People,Low,Very High,40,Termly screening file check,90,14,controls/A.6.1-screening.md
 A.6.3,"Information security awareness, education and training",People,Staff fall for phishing or mishandle data through lack of awareness,People,High,High,30,Termly awareness check,90,14,controls/A.6.3-security-awareness-training.md
+A.6.7,Remote working,People,Learner data is exposed when staff work from home,People,High,Medium,40,Termly remote working check,90,14,controls/A.6.7-remote-working.md
+A.7.2,Physical entry,Physical,Unauthorised people enter the server room or exam store,People,Medium,Very High,50,Termly physical entry check,90,14,controls/A.7.2-physical-entry.md
 A.7.7,Clear desk and clear screen,Physical,Confidential papers or unlocked screens are seen by learners or visitors,People,High,High,50,Monthly clear desk walk-through,30,5,controls/A.7.7-clear-desk-and-clear-screen.md
+A.7.10,Storage media,Physical,Data on lost or reused USB drives is exposed,People,High,Medium,40,Termly media register check,90,14,controls/A.7.10-storage-media.md
+A.7.14,Secure disposal or re-use of equipment,Physical,Old school devices leave with data still on them,Process,Medium,High,50,Termly disposal record check,90,14,controls/A.7.14-secure-disposal-or-reuse.md
+A.8.1,User endpoint devices,Technological,Lost or stolen staff devices expose school data,People,Medium,High,50,Termly device baseline check,90,14,controls/A.8.1-user-endpoint-devices.md
+A.8.2,Privileged access rights,Technological,Admin accounts are misused or taken over,People,Medium,Very High,60,Termly privileged access review,90,14,controls/A.8.2-privileged-access-rights.md
 A.8.5,Secure authentication,Technological,Staff accounts are taken over through stolen or guessed passwords,External,High,High,60,Termly MFA coverage check,90,14,controls/A.8.5-secure-authentication.md
 A.8.7,Protection against malware,Technological,Malware or ransomware spreads across school computers,External,High,High,60,Monthly anti-malware coverage check,30,5,controls/A.8.7-protection-against-malware.md
 A.8.8,Management of technical vulnerabilities,Technological,Attackers exploit unpatched school systems,System,High,High,50,Monthly patch compliance check,30,5,controls/A.8.8-technical-vulnerabilities.md
+A.8.9,Configuration management,Technological,Insecure or drifting settings leave systems exposed,System,High,Medium,40,Termly configuration check,90,14,controls/A.8.9-configuration-management.md
 A.8.13,Information backup,Technological,Critical school data cannot be restored after loss,System,Medium,Very High,60,Termly restore test: critical school data,90,14,controls/A.8.13-information-backup.md
+A.8.15,Logging,Technological,Misuse goes unnoticed and cannot be investigated,System,Medium,High,40,Monthly log review check,30,5,controls/A.8.15-logging.md
+A.8.20,Networks security,Technological,Learner or guest devices reach staff and office systems,System,High,High,50,Termly network separation test,90,14,controls/A.8.20-networks-security.md
+A.8.23,Web filtering,Technological,Learners reach harmful sites or users reach malicious sites,External,High,High,60,Monthly web filter test,30,5,controls/A.8.23-web-filtering.md
+A.8.24,Use of cryptography,Technological,Unencrypted data is read after loss or interception,System,Medium,High,50,Termly encryption check,90,14,controls/A.8.24-use-of-cryptography.md
