@@ -1,6 +1,6 @@
-# ISO/IEC 27001:2022 controls in SimpleRisk Core: 61 worked examples
+# ISO/IEC 27001:2022 controls in SimpleRisk Core: 93 worked examples
 
-61 Annex A controls, each traced from the standard to dated, owner-signed evidence, the way SimpleRisk Core models it: framework, control, linked risk, mitigation plan, compliance test and review cadence.
+93 Annex A controls, each traced from the standard to dated, owner-signed evidence, the way SimpleRisk Core models it: framework, control, linked risk, mitigation plan, compliance test and review cadence.
 
 The examples are written for a small private secondary school, but the pattern fits any small organisation.
 
@@ -27,27 +27,40 @@ The control sits in the middle: the risk names it, the mitigation attaches it, a
 
 ## The examples
 
+All 93 Annex A controls, grouped by the standard's four themes. Controls 8.4 and 8.25 to 8.33 assume the school builds small apps of its own; leave them out if it does not.
+
+### Organisational controls (37)
+
 | Control | Title | Linked risk | Likelihood × impact | Test every |
 | --- | --- | --- | --- | --- |
 | [A.5.1](controls/A.5.1-information-security-policies.md) | Policies for information security | Staff do not know the security rules they are expected to follow | High × Medium | 365 days |
 | [A.5.2](controls/A.5.2-roles-and-responsibilities.md) | Information security roles and responsibilities | Security tasks are missed because nobody owns them | Medium × Medium | 365 days |
 | [A.5.3](controls/A.5.3-segregation-of-duties.md) | Segregation of duties | One person can make and hide an error or fraud | Medium × High | 90 days |
+| [A.5.4](controls/A.5.4-management-responsibilities.md) | Management responsibilities | Security is treated as an IT matter, not a school priority | Medium × Medium | 90 days |
 | [A.5.5](controls/A.5.5-contact-with-authorities.md) | Contact with authorities | The school cannot reach the right authority quickly in an incident | Medium × Medium | 90 days |
+| [A.5.6](controls/A.5.6-special-interest-groups.md) | Contact with special interest groups | The school misses warnings and good practice from peers | Medium × Low | 365 days |
+| [A.5.7](controls/A.5.7-threat-intelligence.md) | Threat intelligence | The school is caught by a threat that was publicly warned about | Medium × Medium | 30 days |
+| [A.5.8](controls/A.5.8-security-in-project-management.md) | Information security in project management | New systems go live with security gaps | Medium × Medium | 365 days |
 | [A.5.9](controls/A.5.9-inventory-of-assets.md) | Inventory of information and other associated assets | Lost or untracked devices and data go unnoticed | High × Medium | 90 days |
 | [A.5.10](controls/A.5.10-acceptable-use.md) | Acceptable use of information and other associated assets | School devices and networks are misused | High × Medium | 90 days |
 | [A.5.11](controls/A.5.11-return-of-assets.md) | Return of assets | School assets and data leave with departing staff | Medium × Medium | 90 days |
 | [A.5.12](controls/A.5.12-classification-of-information.md) | Classification of information | Confidential information is handled like everyday information | Medium × High | 90 days |
+| [A.5.13](controls/A.5.13-labelling-of-information.md) | Labelling of information | Confidential information is not recognised as such | Medium × Medium | 90 days |
 | [A.5.14](controls/A.5.14-information-transfer.md) | Information transfer | Confidential information is sent to the wrong person or intercepted | Medium × High | 90 days |
 | [A.5.15](controls/A.5.15-access-control.md) | Access control | Staff keep or gain access to data they should not see | High × High | 90 days |
 | [A.5.16](controls/A.5.16-identity-management.md) | Identity management | Accounts cannot be traced to a person | Medium × Medium | 90 days |
 | [A.5.17](controls/A.5.17-authentication-information.md) | Authentication information | Passwords are guessed or leaked through poor handling | High × High | 90 days |
+| [A.5.18](controls/A.5.18-access-rights.md) | Access rights | Access is granted without approval or never removed | High × High | 90 days |
 | [A.5.19](controls/A.5.19-supplier-relationships.md) | Information security in supplier relationships | A supplier mishandles or loses school data | Medium × High | 365 days |
 | [A.5.20](controls/A.5.20-supplier-agreements.md) | Addressing information security within supplier agreements | Supplier contracts give the school no security protection | Medium × High | 365 days |
+| [A.5.21](controls/A.5.21-ict-supply-chain.md) | Managing information security in the ICT supply chain | Compromised or unsupported equipment enters the school | Low × Medium | 365 days |
+| [A.5.22](controls/A.5.22-supplier-service-monitoring.md) | Monitoring, review and change management of supplier services | Supplier changes or failures go unnoticed | Medium × Medium | 365 days |
 | [A.5.23](controls/A.5.23-cloud-services.md) | Information security for use of cloud services | Learner data ends up in unapproved or poorly set-up cloud apps | High × High | 90 days |
 | [A.5.24](controls/A.5.24-incident-management-planning.md) | Information security incident management planning and preparation | Incidents are handled late or badly because nobody owns the response | Medium × High | 365 days |
 | [A.5.25](controls/A.5.25-assessment-of-events.md) | Assessment and decision on information security events | Serious events are missed or minor ones overwhelm staff | Medium × Medium | 90 days |
 | [A.5.26](controls/A.5.26-response-to-incidents.md) | Response to information security incidents | Incidents are not contained or reported on time | Medium × High | 90 days |
 | [A.5.27](controls/A.5.27-learning-from-incidents.md) | Learning from information security incidents | The same incidents keep happening | Medium × Medium | 90 days |
+| [A.5.28](controls/A.5.28-collection-of-evidence.md) | Collection of evidence | Evidence is lost or unusable after an incident | Low × Medium | 365 days |
 | [A.5.29](controls/A.5.29-security-during-disruption.md) | Information security during disruption | Security is dropped during disruptions | Medium × High | 365 days |
 | [A.5.30](controls/A.5.30-ict-readiness-for-continuity.md) | ICT readiness for business continuity | A power or internet outage stops critical school services | High × High | 365 days |
 | [A.5.31](controls/A.5.31-legal-and-regulatory-requirements.md) | Legal, statutory, regulatory and contractual requirements | The school breaks a rule it did not know applied | Medium × High | 365 days |
@@ -57,39 +70,83 @@ The control sits in the middle: the risk names it, the mitigation attaches it, a
 | [A.5.35](controls/A.5.35-independent-review.md) | Independent review of information security | Weaknesses go unnoticed because no one checks independently | Medium × Medium | 365 days |
 | [A.5.36](controls/A.5.36-compliance-with-policies.md) | Compliance with policies, rules and standards for information security | Security rules are ignored in day-to-day work | High × Medium | 90 days |
 | [A.5.37](controls/A.5.37-documented-operating-procedures.md) | Documented operating procedures | Critical tasks fail when the usual person is away | High × Medium | 90 days |
+
+### People controls (8)
+
+| Control | Title | Linked risk | Likelihood × impact | Test every |
+| --- | --- | --- | --- | --- |
 | [A.6.1](controls/A.6.1-screening.md) | Screening | Unsuitable people are given access to learners, exams or finance | Low × Very High | 90 days |
 | [A.6.2](controls/A.6.2-terms-of-employment.md) | Terms and conditions of employment | Security duties cannot be enforced with staff | Medium × Medium | 365 days |
 | [A.6.3](controls/A.6.3-security-awareness-training.md) | Information security awareness, education and training | Staff fall for phishing or mishandle data through lack of awareness | High × High | 90 days |
+| [A.6.4](controls/A.6.4-disciplinary-process.md) | Disciplinary process | Serious breaches have no consequences | Low × Medium | 365 days |
 | [A.6.5](controls/A.6.5-responsibilities-after-termination.md) | Responsibilities after termination or change of employment | Former staff disclose confidential school information | Low × Medium | 90 days |
 | [A.6.6](controls/A.6.6-confidentiality-agreements.md) | Confidentiality or non-disclosure agreements | Temporary helpers disclose exam or learner information | Medium × High | 90 days |
 | [A.6.7](controls/A.6.7-remote-working.md) | Remote working | Learner data is exposed when staff work from home | High × Medium | 90 days |
 | [A.6.8](controls/A.6.8-event-reporting.md) | Information security event reporting | Problems are noticed but not reported | High × Medium | 90 days |
+
+### Physical controls (14)
+
+| Control | Title | Linked risk | Likelihood × impact | Test every |
+| --- | --- | --- | --- | --- |
 | [A.7.1](controls/A.7.1-physical-security-perimeters.md) | Physical security perimeters | Intruders enter the site or secure areas | Medium × High | 90 days |
 | [A.7.2](controls/A.7.2-physical-entry.md) | Physical entry | Unauthorised people enter the server room or exam store | Medium × Very High | 90 days |
+| [A.7.3](controls/A.7.3-securing-offices-and-rooms.md) | Securing offices, rooms and facilities | Unattended offices are entered by unauthorised people | Medium × Medium | 90 days |
 | [A.7.4](controls/A.7.4-physical-security-monitoring.md) | Physical security monitoring | Unauthorised entry is not detected | Medium × High | 30 days |
 | [A.7.5](controls/A.7.5-physical-and-environmental-threats.md) | Protecting against physical and environmental threats | Fire, water, heat or lightning damages critical IT | Medium × High | 90 days |
+| [A.7.6](controls/A.7.6-working-in-secure-areas.md) | Working in secure areas | Misconduct in secure areas goes unnoticed | Low × Very High | 90 days |
 | [A.7.7](controls/A.7.7-clear-desk-and-clear-screen.md) | Clear desk and clear screen | Confidential papers or unlocked screens are seen by learners or visitors | High × High | 30 days |
 | [A.7.8](controls/A.7.8-equipment-siting-and-protection.md) | Equipment siting and protection | Sensitive screens or printouts are seen, or equipment stolen | Medium × Medium | 90 days |
 | [A.7.9](controls/A.7.9-security-of-assets-off-premises.md) | Security of assets off-premises | School equipment or papers are lost or stolen off site | Medium × Medium | 90 days |
 | [A.7.10](controls/A.7.10-storage-media.md) | Storage media | Data on lost or reused USB drives is exposed | High × Medium | 90 days |
 | [A.7.11](controls/A.7.11-supporting-utilities.md) | Supporting utilities | Power cuts stop or damage critical IT | High × High | 30 days |
+| [A.7.12](controls/A.7.12-cabling-security.md) | Cabling security | Cables are damaged or tapped | Medium × Medium | 365 days |
 | [A.7.13](controls/A.7.13-equipment-maintenance.md) | Equipment maintenance | Poorly maintained equipment fails or leaks data during repair | Medium × Medium | 90 days |
 | [A.7.14](controls/A.7.14-secure-disposal-or-reuse.md) | Secure disposal or re-use of equipment | Old school devices leave with data still on them | Medium × High | 90 days |
+
+### Technological controls (34)
+
+| Control | Title | Linked risk | Likelihood × impact | Test every |
+| --- | --- | --- | --- | --- |
 | [A.8.1](controls/A.8.1-user-endpoint-devices.md) | User endpoint devices | Lost or stolen staff devices expose school data | Medium × High | 90 days |
 | [A.8.2](controls/A.8.2-privileged-access-rights.md) | Privileged access rights | Admin accounts are misused or taken over | Medium × Very High | 90 days |
+| [A.8.3](controls/A.8.3-information-access-restriction.md) | Information access restriction | Users can see or change data beyond their role | High × High | 90 days |
+| [A.8.4](controls/A.8.4-access-to-source-code.md) | Access to source code | School app code or secrets are exposed or altered | Medium × Medium | 90 days |
 | [A.8.5](controls/A.8.5-secure-authentication.md) | Secure authentication | Staff accounts are taken over through stolen or guessed passwords | High × High | 90 days |
+| [A.8.6](controls/A.8.6-capacity-management.md) | Capacity management | Systems fail because a limit is reached | Medium × Medium | 90 days |
 | [A.8.7](controls/A.8.7-protection-against-malware.md) | Protection against malware | Malware or ransomware spreads across school computers | High × High | 30 days |
 | [A.8.8](controls/A.8.8-technical-vulnerabilities.md) | Management of technical vulnerabilities | Attackers exploit unpatched school systems | High × High | 30 days |
 | [A.8.9](controls/A.8.9-configuration-management.md) | Configuration management | Insecure or drifting settings leave systems exposed | High × Medium | 90 days |
 | [A.8.10](controls/A.8.10-information-deletion.md) | Information deletion | Old personal data is kept and exposed | High × Medium | 365 days |
+| [A.8.11](controls/A.8.11-data-masking.md) | Data masking | Personal data is shared when it is not needed | Medium × Medium | 90 days |
 | [A.8.12](controls/A.8.12-data-leakage-prevention.md) | Data leakage prevention | Sensitive data leaves the school by mistake | High × High | 30 days |
 | [A.8.13](controls/A.8.13-information-backup.md) | Information backup | Critical school data cannot be restored after loss | Medium × Very High | 90 days |
+| [A.8.14](controls/A.8.14-redundancy.md) | Redundancy of information processing facilities | A single device failure takes down school IT | Medium × High | 365 days |
 | [A.8.15](controls/A.8.15-logging.md) | Logging | Misuse goes unnoticed and cannot be investigated | Medium × High | 30 days |
+| [A.8.16](controls/A.8.16-monitoring-activities.md) | Monitoring activities | Attacks in progress are not noticed | Medium × High | 30 days |
+| [A.8.17](controls/A.8.17-clock-synchronization.md) | Clock synchronization | Wrong clocks make logs and evidence unreliable | Medium × Low | 90 days |
+| [A.8.18](controls/A.8.18-privileged-utility-programs.md) | Use of privileged utility programs | Utilities are used to bypass school controls | Medium × Medium | 90 days |
 | [A.8.19](controls/A.8.19-installation-of-software.md) | Installation of software on operational systems | Unapproved software brings malware or instability | High × Medium | 90 days |
 | [A.8.20](controls/A.8.20-networks-security.md) | Networks security | Learner or guest devices reach staff and office systems | High × High | 90 days |
+| [A.8.21](controls/A.8.21-security-of-network-services.md) | Security of network services | Network services are insecure or unreliable | Medium × Medium | 365 days |
+| [A.8.22](controls/A.8.22-segregation-of-networks.md) | Segregation of networks | A compromised device reaches critical systems | Medium × High | 365 days |
 | [A.8.23](controls/A.8.23-web-filtering.md) | Web filtering | Learners reach harmful sites or users reach malicious sites | High × High | 30 days |
 | [A.8.24](controls/A.8.24-use-of-cryptography.md) | Use of cryptography | Unencrypted data is read after loss or interception | Medium × High | 90 days |
+| [A.8.25](controls/A.8.25-secure-development-life-cycle.md) | Secure development life cycle | School-built apps are released with security flaws | Medium × High | 365 days |
+| [A.8.26](controls/A.8.26-application-security-requirements.md) | Application security requirements | Apps are chosen or built without the security the school needs | Medium × Medium | 365 days |
+| [A.8.27](controls/A.8.27-secure-architecture.md) | Secure system architecture and engineering principles | Systems are designed in ways that are hard to secure | Low × Medium | 365 days |
+| [A.8.28](controls/A.8.28-secure-coding.md) | Secure coding | Coding flaws expose school app data | Medium × High | 90 days |
+| [A.8.29](controls/A.8.29-security-testing.md) | Security testing in development and acceptance | Security flaws are released untested | Medium × High | 90 days |
+| [A.8.30](controls/A.8.30-outsourced-development.md) | Outsourced development | Contracted systems are insecure or the school loses control of them | Medium × Medium | 365 days |
+| [A.8.31](controls/A.8.31-separation-of-environments.md) | Separation of development, test and production environments | Testing or development changes damage live data | Medium × High | 90 days |
 | [A.8.32](controls/A.8.32-change-management.md) | Change management | A poorly planned change causes an outage at a critical time | Medium × High | 90 days |
+| [A.8.33](controls/A.8.33-test-information.md) | Test information | Real learner data is exposed through testing | Medium × Medium | 90 days |
+| [A.8.34](controls/A.8.34-protection-during-audit-testing.md) | Protection of information systems during audit testing | Audit activity disrupts systems or leaves access behind | Low × Medium | 365 days |
+
+## Supporting documents
+
+- [Statement of Applicability](docs/statement-of-applicability.md): every control with whether it applies and why.
+- [Risk register](docs/risk-register.md): the linked risk from every example in one table.
+- [Audit calendar](docs/audit-calendar.md): every compliance test grouped by how often it runs.
 
 A flat summary of every example is in [`data/controls-summary.csv`](data/controls-summary.csv).
 
