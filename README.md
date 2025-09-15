@@ -142,6 +142,10 @@ All 93 Annex A controls, grouped by the standard's four themes. Controls 8.4 and
 | [A.8.33](controls/A.8.33-test-information.md) | Test information | Real learner data is exposed through testing | Medium × Medium | 90 days |
 | [A.8.34](controls/A.8.34-protection-during-audit-testing.md) | Protection of information systems during audit testing | Audit activity disrupts systems or leaves access behind | Low × Medium | 365 days |
 
+## ISMS documents (clauses 4 to 10)
+
+The [isms folder](isms/README.md) holds the management system documents that ISO/IEC 27001 certification is based on: scope and context, policy and roles, risk method, risk treatment plan, objectives and metrics, support, internal audit, management review and corrective action.
+
 ## Supporting documents
 
 - [Statement of Applicability](docs/statement-of-applicability.md): every control with whether it applies and why.
