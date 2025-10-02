@@ -151,6 +151,7 @@ The [isms folder](isms/README.md) holds the management system documents that ISO
 - [Statement of Applicability](docs/statement-of-applicability.md): every control with whether it applies and why.
 - [Risk register](docs/risk-register.md): the linked risk from every example in one table.
 - [Audit calendar](docs/audit-calendar.md): every compliance test grouped by how often it runs.
+- [Framework crosswalk](docs/framework-crosswalk.md): every control mapped to NIST CSF 2.0 and CIS Controls v8, also as [CSV](data/framework-crosswalk.csv).
 
 A flat summary of every example is in [`data/controls-summary.csv`](data/controls-summary.csv).
 
