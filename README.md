@@ -146,6 +146,27 @@ All 93 Annex A controls, grouped by the standard's four themes. Controls 8.4 and
 
 The [isms folder](isms/README.md) holds the management system documents that ISO/IEC 27001 certification is based on: scope and context, policy and roles, risk method, risk treatment plan, objectives and metrics, support, internal audit, management review and corrective action.
 
+## ISMS toolkit (Word and Excel)
+
+The [toolkit folder](toolkit/) holds ready-to-adapt Word and Excel files for running the ISMS at Example Academy. The workbooks use live formulas, drop-down lists and summary sheets. Related standards (ISO/IEC 27002, 27005, 27701, ISO 22301, ISO 19011) are referenced where they apply.
+
+| Folder | Files |
+| --- | --- |
+| 1. Gap Assessment Plan | [Gap Assessment Plan.xlsx](toolkit/1.%20Gap%20Assessment%20Plan/Gap%20Assessment%20Plan.xlsx)<br>[Guidance on Gap Assessment.docx](toolkit/1.%20Gap%20Assessment%20Plan/Guidance%20on%20Gap%20Assessment.docx) |
+| 2. SOA | [Statement of Applicability with Implementation Status (SOA).xlsx](toolkit/2.%20SOA/Statement%20of%20Applicability%20with%20Implementation%20Status%20%28SOA%29.xlsx) |
+| 3. Risk Register | [Risk Register.xlsx](toolkit/3.%20Risk%20Register/Risk%20Register.xlsx)<br>[Guidance for Completing Risk Register.docx](toolkit/3.%20Risk%20Register/Guidance%20for%20Completing%20Risk%20Register.docx) |
+| 4. Scope and Context Definition | [Scope.docx](toolkit/4.%20Scope%20and%20Context%20Definition/Scope.docx) |
+| 5. Asset Inventory | [Asset Inventory.xlsx](toolkit/5.%20Asset%20Inventory/Asset%20Inventory.xlsx) |
+| 6. Business Continuity and Disaster Recovery Plan | [Business Continuity Plan.docx](toolkit/6.%20Business%20Continuity%20and%20Disaster%20Recovery%20Plan/Business%20Continuity%20Plan.docx)<br>[Disaster Recovery Plan.docx](toolkit/6.%20Business%20Continuity%20and%20Disaster%20Recovery%20Plan/Disaster%20Recovery%20Plan.docx) |
+| 7. Information Security Policy and Procedures | [Information Security Policy and Procedures.docx](toolkit/7.%20Information%20Security%20Policy%20and%20Procedures/Information%20Security%20Policy%20and%20Procedures.docx) |
+| 8. Awareness and Training Plan | [Awareness and Training Plan.docx](toolkit/8.%20Awareness%20and%20Training%20Plan/Awareness%20and%20Training%20Plan.docx) |
+| 9. Management Review Meeting | [Management Review Meeting.docx](toolkit/9.%20Management%20Review%20Meeting/Management%20Review%20Meeting.docx)<br>[Performance Measurement and Findings.xlsx](toolkit/9.%20Management%20Review%20Meeting/Performance%20Measurement%20and%20Findings.xlsx) |
+| 10. ISMS Checklists | [ISMS Implementation Checklist.docx](toolkit/10.%20ISMS%20Checklists/ISMS%20Implementation%20Checklist.docx)<br>[Information Risk Checklist.docx](toolkit/10.%20ISMS%20Checklists/Information%20Risk%20Checklist.docx)<br>[Mandatory ISMS Documentation Checklist.docx](toolkit/10.%20ISMS%20Checklists/Mandatory%20ISMS%20Documentation%20Checklist.docx) |
+| 11. Internal Audit Plan | [Internal Audit Plan.docx](toolkit/11.%20Internal%20Audit%20Plan/Internal%20Audit%20Plan.docx)<br>[Internal Audit Checklist.xlsx](toolkit/11.%20Internal%20Audit%20Plan/Internal%20Audit%20Checklist.xlsx) |
+| 12. Return on Investment (ROI) | [Return on Investment (ROI).docx](toolkit/12.%20Return%20on%20Investment%20%28ROI%29/Return%20on%20Investment%20%28ROI%29.docx) |
+
+The Risk Register workbook holds the 93 control-linked risks plus 17 further school scenarios, 110 in all.
+
 ## Supporting documents
 
 - [Statement of Applicability](docs/statement-of-applicability.md): every control with whether it applies and why.
