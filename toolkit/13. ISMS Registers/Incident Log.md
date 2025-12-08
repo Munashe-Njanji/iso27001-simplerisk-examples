@@ -8,7 +8,7 @@ Excel version, with formulas, drop-down lists and summary sheets: [Incident Log.
 
 - **Purpose:** Records every reported information security event and incident, how it was handled and what was learned (A.5.24 to A.5.28, A.6.8).
 - **How to fill in:** Add one row per report. Days to notify and days to close calculate themselves. Severity follows the incident plan: Low, Medium, High.
-- **Notification:** Where personal data may be affected, check the legal deadline for notifying the regulator (see the Legal and Regulatory Register). Exam incidents go to the exam board at once.
+- **Notification:** Report a personal data breach to POTRAZ within 24 hours of becoming aware of it, on Form DP3, and tell affected people within 72 hours where the risk is high (SI 155 of 2024, s 17; see the Legal and Regulatory Register). Exam incidents go to the exam board at once.
 - **Example data:** Entries are illustrative for a fictional school and match the Findings log in Performance Measurement and Findings.xlsx.
 
 ## Incidents
