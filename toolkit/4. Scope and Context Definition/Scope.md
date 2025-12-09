@@ -45,7 +45,7 @@ Example Academy is a fictional private secondary school with about 600 learners 
 | Reliance on cloud services | Internal | Supplier and cloud controls carry much of the risk |
 | Learners and visitors on site daily | Internal | Physical, network and acceptable use separation needed |
 | Exam centre obligations | External | Strict confidentiality and evidence for exam materials |
-| Data protection law | External | Lawful processing, rights requests and breach notification |
+| Data protection law: Cyber and Data Protection Act [Chapter 12:07] and SI 155 of 2024 | External | Data controller licence, certified DPO, rights requests and breach notice within 24 hours |
 | Power and internet outages | External | Backup power and continuity planning are essential |
 | Phishing and ransomware aimed at schools | External | Awareness, MFA, backup and monitoring are priorities |
 
@@ -58,7 +58,7 @@ Example Academy is a fictional private secondary school with about 600 learners 
 | Staff | Clear rules, working systems, protection of their own data | Yes |
 | Board and owners | Managed risk, protected reputation, value for money | Yes |
 | Exam boards | Secure handling of papers, entries and results | Yes |
-| Data protection regulator | Lawful processing, timely breach notice | Yes |
+| Data protection regulator (POTRAZ) | Licensed data controller, certified DPO, breach notice within 24 hours | Yes |
 | Education ministry | Accurate returns, compliance with regulations | Yes |
 | Suppliers | Clear requirements, cooperation in incidents | Yes |
 | Insurer | Reasonable security measures as a condition of cover | Yes |
