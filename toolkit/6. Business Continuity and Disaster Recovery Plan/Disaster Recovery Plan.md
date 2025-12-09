@@ -59,7 +59,7 @@ This plan sets out how the Head of IT restores Example Academy's IT systems and 
 - Do not pay a ransom without board approval and legal advice.
 - Assume connected backups are compromised until checked; use the offline or immutable copy.
 - Rebuild affected machines from clean images rather than cleaning them.
-- Report to the data protection regulator if personal data may have been accessed, within the legal deadline.
+- Report to POTRAZ within 24 hours of becoming aware that personal data may have been accessed (Form DP3), and tell affected people within 72 hours where the risk is high.
 
 ## 6. Spares and resources
 
