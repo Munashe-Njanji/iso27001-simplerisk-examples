@@ -5,7 +5,7 @@
 ## Why this control
 
 - **Schools hold children's personal data.** Names, dates of birth, health notes, results and family details.
-- **There is a legal duty.** Data protection law applies (in Zimbabwe, the Cyber and Data Protection Act).
+- **There is a legal duty.** Data protection law applies (in Zimbabwe, the Cyber and Data Protection Act [Chapter 12:07] and SI 155 of 2024, which require a data controller licence and a certified data protection officer).
 - **It is a whole-school control.** The office, teachers, the exams office and the bursary all handle personal data.
 
 ## The control

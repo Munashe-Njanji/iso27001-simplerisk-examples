@@ -18,7 +18,7 @@ In plain words, A.5.24 asks the organisation to plan and prepare for handling se
 | Control Long Name | A written incident plan with named roles and a reporting route |
 | Control Number | A.5.24 |
 | Control Description | The school has a written incident response plan with roles, contacts and reporting routes, and staff know how to report an incident. |
-| Supplemental Guidance | The plan covers phishing, lost devices, ransomware, data breaches and exam paper leaks. It names an incident lead and a deputy, escalation to the headteacher, and when to inform parents, the regulator and the exam board. |
+| Supplemental Guidance | The plan covers phishing, lost devices, ransomware, data breaches and exam paper leaks. It names an incident lead and a deputy, escalation to the headteacher, and when to inform parents, the regulator and the exam board. In Zimbabwe a personal data breach goes to POTRAZ within 24 hours (SI 155 of 2024). |
 | Control Class · Phase · Family · Priority | Administrative · Respond · Organisational · High |
 | Mapped Control Frameworks | ISO/IEC 27001:2022, mapped by Add Mapping |
 | Mitigation Percent | 50 |

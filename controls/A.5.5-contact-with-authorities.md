@@ -18,7 +18,7 @@ In plain words, A.5.5 asks the organisation to establish and maintain contact wi
 | Control Long Name | A current list of authorities and when to contact them |
 | Control Number | A.5.5 |
 | Control Description | The school keeps a current list of authorities to contact about security incidents, with named people who make contact and the situations that require it. |
-| Supplemental Guidance | Contacts: police cybercrime unit, data protection regulator, exam board, ministry of education, insurer, internet provider. Each entry has a phone, email and the trigger for contacting them. |
+| Supplemental Guidance | Contacts: police cybercrime unit, data protection regulator (POTRAZ in Zimbabwe), exam board, ministry of education, insurer, internet provider. Each entry has a phone, email and the trigger for contacting them. |
 | Control Class · Phase · Family · Priority | Administrative · Respond · Organisational · Low |
 | Mapped Control Frameworks | ISO/IEC 27001:2022, mapped by Add Mapping |
 | Mitigation Percent | 20 |

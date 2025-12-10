@@ -18,7 +18,7 @@ In plain words, A.5.31 asks the organisation to identify, document and keep up t
 | Control Long Name | A register of the rules that apply to school information |
 | Control Number | A.5.31 |
 | Control Description | The school keeps a register of laws, regulations, exam board rules and contracts that set information security requirements, with an owner for each. |
-| Supplemental Guidance | Entries: data protection law (in Zimbabwe, the Cyber and Data Protection Act), exam board instructions for conducting exams, education ministry requirements, key supplier contracts. Each lists the main requirements and the controls that meet them. |
+| Supplemental Guidance | Entries: data protection law (in Zimbabwe, the Cyber and Data Protection Act [Chapter 12:07] and SI 155 of 2024), exam board instructions for conducting exams, education ministry requirements, key supplier contracts. Each lists the main requirements and the controls that meet them. |
 | Control Class · Phase · Family · Priority | Administrative · Identify · Organisational · Medium |
 | Mapped Control Frameworks | ISO/IEC 27001:2022, mapped by Add Mapping |
 | Mitigation Percent | 30 |
