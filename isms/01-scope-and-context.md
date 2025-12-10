@@ -12,7 +12,7 @@ These issues shape what the ISMS must achieve. They are reviewed at each managem
 | --- | --- | --- |
 | Small IT team of one or two people | Internal | Controls must be simple, automated where possible, and not depend on one person |
 | Exam centre duties to the exam board | External | Exam materials and candidate data need strict confidentiality and evidence of control |
-| Data protection law (in Zimbabwe, the Cyber and Data Protection Act) | External | Learner, parent and staff personal data must be protected and handled lawfully |
+| Data protection law (in Zimbabwe, the Cyber and Data Protection Act [Chapter 12:07] and SI 155 of 2024) | External | Learner, parent and staff personal data must be protected and handled lawfully; the school needs a data controller licence and a certified data protection officer |
 | Frequent power cuts and internet outages | External | Continuity and backup power controls are essential |
 | Heavy reliance on cloud services | Internal | Supplier and cloud controls carry much of the risk |
 | Limited budget | Internal | Free and built-in tools are preferred; spending is prioritised by risk |
@@ -27,7 +27,7 @@ These issues shape what the ISMS must achieve. They are reviewed at each managem
 | Staff | Clear rules and working systems | Policies, training, roles |
 | Board and owners | Risk is managed; the school's reputation is protected | Management review, risk register |
 | Exam boards | Secure handling of papers, entries and results | Exam-related controls, secure areas, transfer rules |
-| Data protection regulator | Lawful processing and timely breach notice | Privacy controls, incident response |
+| Data protection regulator (POTRAZ) | Lawful processing, a current licence, and breach notice within 24 hours | Privacy controls, incident response, Legal and Regulatory Register |
 | Education ministry | Accurate returns and compliance with education rules | Records, legal register |
 | Suppliers | Clear requirements and cooperation | Supplier agreements and reviews |
 

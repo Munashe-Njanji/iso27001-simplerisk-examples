@@ -15,7 +15,7 @@ The ISMS runs on named people with the right skills, a yearly budget line, a com
 | Role | Competence needed | How it is gained | Evidence |
 | --- | --- | --- | --- |
 | Head of IT | ISMS operation, risk assessment, technical controls | Formal security training or certification, peer groups | Certificates, CPD log |
-| Data protection lead | Data protection law and practice | Regulator guidance, short course | Course record |
+| Data protection officer | Data protection law and practice | POTRAZ-approved DPO certification course, then yearly refresher training (SI 155 of 2024) | DPO certificate |
 | Exams officer | Exam board security instructions | Exam board training | Training record |
 | Internal auditor | Auditing against ISO/IEC 27001 | Internal auditor course | Certificate |
 | Incident lead | Running the incident plan | Tabletop exercise | Exercise notes |
@@ -32,7 +32,7 @@ Every staff member knows the policy, how their work affects security, and what h
 | Termly security update | Senior leadership | Each term | Head of IT | Leadership meeting |
 | Yearly ISMS report | Board | Once a year | Headteacher | Board meeting |
 | Scam warnings | Staff and parents | As needed | Head of IT, office | Email and newsletter |
-| Incident notifications | Regulator, exam board, parents | Within required deadlines | Incident lead | As the incident plan says |
+| Incident notifications | POTRAZ, exam board, parents | POTRAZ within 24 hours of a personal data breach; affected people within 72 hours where the risk is high; exam board at once | Incident lead | As the incident plan says |
 | Security requirements | Suppliers | At contract and renewal | Bursar | Contract terms |
 
 ## Documented information (7.5)
